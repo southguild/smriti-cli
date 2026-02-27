@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://smriti.tech/logo-dark.svg" alt="Smriti" width="180" />
+  <img src="assets/logo-color.png" alt="Smriti" width="120" />
   <br />
   <strong>smriti CLI</strong>
   <br />
